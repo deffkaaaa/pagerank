@@ -1,0 +1,5 @@
+strategy,seqMs,parMs,speedup
+Sequential,16,3436,16,3436,1,0000
+ForkJoin,16,3436,8,2840,1,9729
+ExecutorService,16,3436,8,3566,1,9558
+ThreadPool,16,3436,10,9969,1,4862
